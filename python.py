@@ -1,4 +1,5 @@
 a =5
 b=6
-sum = a+b
+c = 7
+sum = a+b+c
 print("SUM OF TWO NUMBERS")
